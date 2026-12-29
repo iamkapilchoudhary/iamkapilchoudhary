@@ -1,8 +1,5 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=kapil%20choudhary&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=**AI%20%26%20Technology%20Enthusiast%20%7C%20Aspiring%20AI%20Engineer%20%7C%20Agentic%20AI%20Developer**&descSize=18&descAlignY=55&textBg=false"/>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Think%20in%20algorithms%2C%20act%20with%20logic%2C%20dream%20in%20innovation" alt="Typing introduction" />
-</p>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm kapil choudhary</h1>
+<h3 align="center">**AI & Technology Enthusiast | Aspiring AI Engineer | Agentic AI Developer**</h3>
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=iamkapilchoudhary">
@@ -111,6 +108,9 @@
   <a href="https://portfolioclean-ruby.vercel.app/"><img align="center" src="https://img.shields.io/badge/Website-46BC99?style=for-the-badge&logo=About.me&logoColor=white" alt="Personal Website"/></a>&nbsp;&nbsp;
   <a href="https://wa.me/9425334680"><img align="center" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
+
+## 💬 Quote
+> Think in algorithms, act with logic, dream in innovation
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
